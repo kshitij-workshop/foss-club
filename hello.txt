@@ -5,3 +5,7 @@ added new feature
 rohit added a new feature
 
 Added another new feature
+
+
+add sum method
+
